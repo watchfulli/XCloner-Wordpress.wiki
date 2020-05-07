@@ -1,9 +1,9 @@
-## Setup the github repository secrets to include
+## Setup the github repository secrets to include:
 
-SVN_USERNAME - wordpress repo username
-SVN_PASSWORD - wordpress repo password
+* SVN_USERNAME - wordpress repo username
+* SVN_PASSWORD - wordpress repo password
 
-Setup a new github action with the following main.yml file content
+## Setup a new github action with the following main.yml file content
 
 '''
 name: Deploy to WordPress.org
