@@ -4,7 +4,7 @@ Microsoft Azure Blob can be used as a remote destination for XCloner. Follow the
 1. Login to your Microsoft account and visit the [Create Storage](https://portal.azure.com/#create/Microsoft.StorageAccount-ARM) area.
 1. Select a `Subscription` and `Resource Group`.
 1. Complete the following fields in the `Instance details` area:
-   1. `Storage Account Name`: unique_account_name 
+   1. `Storage Account Name`: unique_account_name. **Make note of the account name for use below. **
    1. `Location`: The server physically closest to the server hosting your website is usually the best choice. 
    1. `Performance`: Standard.
    1. `Account Kind`: StorageV2
@@ -20,13 +20,16 @@ Microsoft Azure Blob can be used as a remote destination for XCloner. Follow the
 1. If you completed the steps above properly, you should now be viewing the storage account resource you created above. If not, you can navigate to the resource from the [Azure Portal[(https://portal.azure.com/#home). From the portal click `Storage Accounts > unique_account_name` (see Step 1).
 1. Click the `Containers` link in the vertical menu in the `Blob service` area.
 1. Click the `+Container` button at the top of the screen. Complete the following fields:
-   1. `Name`: your_container_name
+   1. `Name`: your_container_name. **Make note of the container name for use below.**
    1. `Public access level`: Private
 1. Click the `Create` button at the bottom-right.
+.
+## Step3 — Locate API Key for container access
+1. As above, navigate to the resource you created in Step 1 from the [Azure Portal[(https://portal.azure.com/#home). From the portal click `Storage Accounts > unique_account_name` (see Step 1).
+1. Click the `Access keys` link in the vertical menu in the `Settings` area.
+1. **Make note of one of the two keys provided for use below.**
 
-![Dropbox access credentials](https://user-images.githubusercontent.com/3446372/81953152-f4bb3d00-95cc-11ea-84f1-610177a88fd8.png)
-
-## Step 3 — Configure XCloner
+## Step 4 — Configure XCloner
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Remote Storage`. 
 1. Select `Dropbox Storage` and enter the `Access Token` and `App Secret` noted in Step 2, above. 
 1. (Optional) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above). 
