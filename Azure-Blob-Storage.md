@@ -4,7 +4,7 @@ Microsoft Azure Blob can be used as a remote destination for XCloner. Follow the
 1. Login to your Microsoft account and visit the [Create Storage](https://portal.azure.com/#create/Microsoft.StorageAccount-ARM) area.
 1. Select a `Subscription` and `Resource Group`.
 1. Complete the following fields in the `Instance details` area:
-   1. `Storage Account Name`: unique_account_name. **Make note of the account name for use below. **
+   1. `Storage Account Name`: unique_account_name. **Make note of the account name for use below.**
    1. `Location`: The server physically closest to the server hosting your website is usually the best choice. 
    1. `Performance`: Standard.
    1. `Account Kind`: StorageV2
