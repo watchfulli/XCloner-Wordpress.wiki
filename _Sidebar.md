@@ -2,12 +2,34 @@
 ### Getting Started
 1. Installing XCloner
 1. Generating your first backup
+1. Scheduling your first backup
 
-### Personalizing XCloner
-1. XCloner Settings
-   1. dd
-   1. dd
-1. Making your first backup
+### Optimizing XCloner
+1. General Options
+1. Mysql Options
+1. System Options
+1. Cleanup Options
+
+### Configuring remote storage 
+1. FTP Storage
+1. SFTP Storage
+1. Amazon S3 Storage
+1. Dropbox Storage
+1. Azure Blob Storage
+1. Backblaze Storage
+1. WebDav Storage
+1. Google Drive Storage
+
+### Manage your backups
+1. Download a backup
+1. Upload a backup to remote storage
+1. List backup content
+1. Encrypt/Decrypt a backup
+1. Delete a backup
+
+### Restore a backup
+1. Restore on the same domain
+1. Restore on a different domain
 
 ### XCloner Maintenance
 1. Upgrading XCloner
