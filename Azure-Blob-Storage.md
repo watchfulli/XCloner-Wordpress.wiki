@@ -13,7 +13,7 @@ Microsoft Azure Blob can be used as a remote destination for XCloner. Follow the
 1. Click the `Review + create` button at the lower-left.
 2. Wait for the `Validation passed` message to appear then click the `Create` button at the lower-left.
 
-![Azure Storage settings](https://user-images.githubusercontent.com/3446372/81992315-cf4c2480-9608-11ea-8227-55f3589958cd.png)
+![Azure Storage settings](https://user-images.githubusercontent.com/3446372/81992489-2d790780-9609-11ea-9e0c-e185d63eb552.png)
 
 ## Step 2 — Generate Dropbox Access Token
 1. Once a Dropbox app has been created you will be presented with the `Settings` page. 
