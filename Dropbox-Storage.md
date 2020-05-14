@@ -35,5 +35,7 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
 Once XCloner has been configured for remote backup storage at Dropbox, backup archives may be transferred to Dropbox in three ways:
 1. When manually generating a backup, click the `Send backup to remote storage` button once the backup process is complete:
 ![Upload backup after manual archive creation](https://user-images.githubusercontent.com/3446372/81960536-b62a8000-95d6-11ea-8c81-8482006c7654.png)
-1. 
-1. 
+1. When scheduling a backup, select `Dropbox` from the `Sent to Remote Storage` dropdown:
+![Upload backup after scheduled backup completes](https://user-images.githubusercontent.com/3446372/81960711-fc7fdf00-95d6-11ea-948a-23f830783308.png)
+1. In the ``Manage Backups` area click the `Send backup to remote storage` button:
+![screely-1589474277071](https://user-images.githubusercontent.com/3446372/81960980-5f717600-95d7-11ea-9c32-cb649acfeef0.png)
