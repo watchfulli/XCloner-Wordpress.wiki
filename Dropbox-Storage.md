@@ -11,14 +11,14 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
 
 ![Dropbox App parameters](https://user-images.githubusercontent.com/3446372/81952443-1a941200-95cc-11ea-9408-8cd1e8d4179c.png)
 
-# Step 2 — Generate Dropbox Access Token
+## Step 2 — Generate Dropbox Access Token
 1. Once a Dropbox app has been created you will be presented with the `Settings` page. 
 2. Click the `Show` link as indicated below to reveal the `App secret`. Note this for use below.
 3. In the `Generated access token` area click the `Generate` button. Note this for use later on.
 
 ![Dropbox access credentials](https://user-images.githubusercontent.com/3446372/81953152-f4bb3d00-95cc-11ea-84f1-610177a88fd8.png)
 
-# Step 3 — Configure XCloner
+## Step 3 — Configure XCloner
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Remote Storage`. 
 1. Select `Dropbox Storage` and enter the `Access Token` and `App Secret` noted in Step 2, above. 
 1. (Optional) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above).
@@ -31,7 +31,7 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
 
 ![Dropbox settings in XCloner](https://user-images.githubusercontent.com/3446372/81959927-d3ab1a00-95d5-11ea-9ecb-62cd640e16bd.png)
 
-# Storing backup archives on Dropbox
+## Storing backup archives on Dropbox
 Once XCloner has been configured for remote backup storage at Dropbox, backup archives may be transferred to Dropbox in three ways:
 1. When manually generating a backup, click the `Send backup to remote storage` button once the backup process is complete:
 ![Upload backup after manual archive creation](https://user-images.githubusercontent.com/3446372/81960536-b62a8000-95d6-11ea-8c81-8482006c7654.png)
