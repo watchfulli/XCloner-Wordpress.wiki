@@ -4,6 +4,7 @@
 1. Installing XCloner
 1. [Generating your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Generating-your-first-backup)
 1. Scheduling your first backup
+1. [Troubleshooting](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting)
 
 ### Optimizing XCloner
 1. General Options
