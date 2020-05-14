@@ -1,6 +1,6 @@
 Dropbox can be used as a remote destination for XCloner. Follow the steps below to configure Dropbox in XCloner.
 
-# Step 1 — Create a Dropbox app
+## Step 1 — Create a Dropbox app
 1. Login to your Dropbox account and visit the [Apps](https://www.dropbox.com/developers/apps) area.
 1. Click the `Create App` link at the top-right.
 1. Select the following for the app details:
