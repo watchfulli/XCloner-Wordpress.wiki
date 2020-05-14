@@ -5,7 +5,7 @@
 
 ### Personalizing XCloner
 1. XCloner Settings
-1.1 dd
+ 1. 
 1. Making your first backup
 
 ### XCloner Maintenance
