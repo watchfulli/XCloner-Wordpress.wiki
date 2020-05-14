@@ -1,6 +1,6 @@
+Here are the current system requirements for XCloner for WordPress:
 
-temp: 
-PHP 5.6 or higher
-Safe_mode Off
-Mysql 5 and above
-Wordpress 3.0.1 or higher
+* PHP 5.6 or higher
+* Mysql 5 and above
+* Wordpress 3.0.1 or higher
+* Safe_mode Off
