@@ -15,7 +15,7 @@
 1. FTP Storage
 1. SFTP Storage
 1. Amazon S3 Storage
-1. Dropbox Storage
+1. [Dropbox Storage](https://github.com/watchfulli/XCloner-Wordpress/wiki/Dropbox-Storage)
 1. Azure Blob Storage
 1. Backblaze Storage
 1. WebDav Storage
