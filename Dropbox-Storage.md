@@ -7,7 +7,8 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
    1. `Choose an API`: Dropbox API
    1. `Choose the type of access you need`: App Folder
    1. `Name your app`: Enter a unique name for your app
-1. Agree to the Terms & Conditions and click the `Create App` button at the lower-right.
 ![Dropbox App details](https://user-images.githubusercontent.com/3446372/81952070-9e99ca00-95cb-11ea-95a4-b4110015f08d.png)
+1. Agree to the Terms & Conditions and click the `Create App` button at the lower-right.
+
 #Generate Dropbox Access Token
 1. 
