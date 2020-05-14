@@ -21,11 +21,11 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
 ## Step 3 — Configure XCloner
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Remote Storage`. 
 1. Select `Dropbox Storage` and enter the `Access Token` and `App Secret` noted in Step 2, above. 
-1. (Optional) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above).
+1. (Optional) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above). 
 1. (Optional) Specify the `Cleanup Days`, the maximum number of days that a file will be stored on Dropbox. `0` disables this feature (files will not be removed based on age).
 1. (Optional) Specify the `Cleanup by Quantity`, the maximum number of backup archives to keep on the sever. `0` disables this feature (files will not be removed based the number of files).
 1. (Optional) Specify the `Cleanup by Capacity`, the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature (files will not be removed based capacity).
-1. (Optional) Specify the `Keep backups taken on days`, the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. For example, entering `1` here will retain all backups created on the 1st day of each month.  `0` disables this feature (files will not be retained based on the date the backup was created).
+1. (Optional) Specify the `Keep backups taken on days`, the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. For example, entering `1` here will retain all backups created on the 1st day of each month. Multiple days may be listed as a comma-separated list.  `0` disables this feature (files will not be retained based on the date the backup was created).
 1. Click the `Verify` button to test the settings. If your `App secret` and `Access Token` are valid, you will see a `Dropbox connection is valid.` message at the top of the page. 
 1. Click the `Save Settings` button to complete Dropbox Configuration.
 
