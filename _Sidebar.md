@@ -1,4 +1,5 @@
-Home
-1. ss
-2. fff
-3. ddd
+# WordPress
+Getting Started
+1. Installing XCloner
+2. Upgrading XCloner
+3. Removing XCloner
