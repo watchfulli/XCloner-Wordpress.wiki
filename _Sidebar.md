@@ -1,11 +1,12 @@
 # WordPress Docs
 ### Getting Started
+1. Installing XCloner
+1. Generating your first backup
 
-1.0 Installing XCloner
-1.1 Generating your first backup
-2.0 dd
 ### Personalizing XCloner
 1. XCloner Settings
+  1. dd
+  1. dd
 1. Making your first backup
 
 ### XCloner Maintenance
