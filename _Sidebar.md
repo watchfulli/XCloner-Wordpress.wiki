@@ -5,7 +5,10 @@
 
 ### Personalizing XCloner
 1. XCloner Settings
- 1. 
+* General Options
+* Mysql options
+* System Options
+* Cleanup Options
 1. Making your first backup
 
 ### XCloner Maintenance
