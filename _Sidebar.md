@@ -1,5 +1,6 @@
 # WordPress
-Getting Started
+## Getting Started
 1. Installing XCloner
-+ Upgrading XCloner
-+ Removing XCloner
+2. Upgrading XCloner
+3. Removing XCloner
+
