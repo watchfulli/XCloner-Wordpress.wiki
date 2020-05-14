@@ -11,14 +11,18 @@ Microsoft Azure Blob can be used as a remote destination for XCloner. Follow the
    1. `Replication`: Locally-redundant storage
    1. `Access Tier`: Cool
 1. Click the `Review + create` button at the lower-left.
-2. Wait for the `Validation passed` message to appear then click the `Create` button at the lower-left.
+1. Wait for the `Validation passed` message to appear then click the `Create` button at the lower-left.
+1. Wait until you see the `Your deployment is complete` message, then click the `Go to resource` button.
 
 ![Azure Storage settings](https://user-images.githubusercontent.com/3446372/81992489-2d790780-9609-11ea-9e0c-e185d63eb552.png)
 
-## Step 2 — Generate Dropbox Access Token
-1. Once a Dropbox app has been created you will be presented with the `Settings` page. 
-2. Click the `Show` link as indicated below to reveal the `App secret`. Note this for use below.
-3. In the `Generated access token` area click the `Generate` button. Note this for use later on.
+## Step 2 — Create a new storage container
+1. If you completed the steps above properly, you should now be viewing the storage account resource you created above. If not, you can navigate to the resource from the [Azure Portal[(https://portal.azure.com/#home). From the portal click `Storage Accounts > unique_account_name` (see Step 1).
+1. Click the `Containers` link in the vertical menu in the `Blob service` area.
+1. Click the `+Container` button at the top of the screen. Complete the following fields:
+   1. `Name`: your_container_name
+   1. `Public access level`: Private
+1. Click the `Create` button at the bottom-right.
 
 ![Dropbox access credentials](https://user-images.githubusercontent.com/3446372/81953152-f4bb3d00-95cc-11ea-84f1-610177a88fd8.png)
 
