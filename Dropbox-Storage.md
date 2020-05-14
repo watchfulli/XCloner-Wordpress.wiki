@@ -39,3 +39,6 @@ Once XCloner has been configured for remote backup storage at Dropbox, backup ar
 ![Upload backup after scheduled backup completes](https://user-images.githubusercontent.com/3446372/81960711-fc7fdf00-95d6-11ea-948a-23f830783308.png)
 1. In the `Manage Backups` area click the `Send backup to remote storage` button:
 ![screely-1589474277071](https://user-images.githubusercontent.com/3446372/81960980-5f717600-95d7-11ea-9c32-cb649acfeef0.png)
+
+Uploaded files can then be viewed on Dropbox.com or any remote file client with Dropbox support: 
+![File list in Dropbox](https://user-images.githubusercontent.com/3446372/81963329-8e3d1b80-95da-11ea-85a1-094f918bee2a.png)
