@@ -31,6 +31,10 @@
 1. Restore on the same domain
 1. Restore on a different domain
 
+### Multisite backups
+1. Generating a multisite backup
+1. Restoring a multisite backup
+
 ### XCloner Maintenance
 1. Upgrading XCloner
 1. Removing XCloner
