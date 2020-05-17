@@ -49,9 +49,9 @@ Once XCloner has been configured for remote backup storage at Azure, backup arch
 1. When manually generating a backup, click the `Send backup to remote storage` button once the backup process is complete:
 ![Upload backup after manual archive creation](https://user-images.githubusercontent.com/3446372/81960536-b62a8000-95d6-11ea-8c81-8482006c7654.png)
 1. When scheduling a backup, select `Azure Blob` from the `Sent to Remote Storage` dropdown:
-![Upload backup after scheduled backup completes](https://user-images.githubusercontent.com/3446372/81960711-fc7fdf00-95d6-11ea-948a-23f830783308.png)
+![Send to Azure BLOB](https://user-images.githubusercontent.com/3446372/82134745-93f45600-97c0-11ea-8514-8673ce6858c1.png)
 1. In the `Manage Backups` area click the `Send backup to remote storage` button:
 ![screely-1589474277071](https://user-images.githubusercontent.com/3446372/81960980-5f717600-95d7-11ea-9c32-cb649acfeef0.png)
 
-Uploaded files can then be viewed on Dropbox.com or any remote file client with Dropbox support: 
-![File list in Dropbox](https://user-images.githubusercontent.com/3446372/81963329-8e3d1b80-95da-11ea-85a1-094f918bee2a.png)
+Uploaded files can then be viewed on Azure or any remote file client with Azure BLOB support: 
+![BLOBs at Azure Storage](https://user-images.githubusercontent.com/3446372/82134829-a7ec8780-97c1-11ea-87d6-f9a48d48237e.png)
