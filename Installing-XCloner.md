@@ -1,3 +1,7 @@
+XCloner should be installed directly from the WordPress plugin repository or by downloading a package and manually uploading. 
+
+
+ 
 In most cases, the best way to install XCloner is to do so from the plugin installer in the WordPress backend:
 
 1. Log in to the backend of your WordPress site. From the left menu, select `Plugins > Add New`.
