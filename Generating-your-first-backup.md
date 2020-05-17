@@ -1,1 +1,1 @@
-Coming Soon
+In this document we will detail the basic process of generating a complete site backup using the default settings.  
