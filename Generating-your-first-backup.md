@@ -6,6 +6,7 @@ In this document we will detail the basic process of generating a complete site 
    1. `[domain]`: Use this shortcode to include the domain where the backup was performed.
    1. `[hostname]`: Use this shortcode to include the hostname where the backup was performed.
 1. cdd
+
 ![Backup Options](https://user-images.githubusercontent.com/3446372/82135409-20564700-97c8-11ea-8898-c8a9e413b2fe.png)
 
 ## Database Options
