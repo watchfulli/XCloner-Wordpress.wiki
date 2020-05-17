@@ -5,13 +5,14 @@ In this document we will detail the basic process of generating a complete site 
    1. `[time]`: Use this shortcode to include the time the backup was performed.
    1. `[domain]`: Use this shortcode to include the domain where the backup was performed.
    1. `[hostname]`: Use this shortcode to include the hostname where the backup was performed. This is often reported as the IP Address of the server.
-1. Review the `Send Email Notification To` field. By default the `Administration Email Address` from the site settings is used.
-1. When you are satisfied with the `Backup Options`, click the `Next` button at the bottom of the page.
+1. Review the `Send Email Notification To` field. By default the `Administration Email Address` from the site settings is used but you may enter any valid Email address.
+1. Click the `Next` button at the bottom of the page.
 
 ![Backup Options](https://user-images.githubusercontent.com/3446372/82135409-20564700-97c8-11ea-8898-c8a9e413b2fe.png)
 
 ## B. Database Options
 1. ccc
+
 ![Database Options](https://user-images.githubusercontent.com/3446372/82135410-21877400-97c8-11ea-80b9-771694276f71.png)
 
 ![Files Options](https://user-images.githubusercontent.com/3446372/82135411-22200a80-97c8-11ea-9573-f6aa6fca2798.png)
