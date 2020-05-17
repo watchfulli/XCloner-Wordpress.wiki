@@ -1,7 +1,6 @@
 In this document we will detail the basic process of generating a complete site backup using the default settings.  
 
 1. sss
-
 ![Backup Options](https://user-images.githubusercontent.com/3446372/82135409-20564700-97c8-11ea-8898-c8a9e413b2fe.png)
 
 1. ccc
