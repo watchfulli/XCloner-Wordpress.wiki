@@ -1,4 +1,4 @@
-In this document we will detail the basic process of generating a complete site backup using the default settings.  
+In this document we will detail the basic process of generating a complete site backup using the default settings. Follow through all 4 steps to complete the process.  
 ## Backup Options
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Generate Backup`. 
 1. Review the default backup name. The following shortcodes may be used to dynamically modify the name:
