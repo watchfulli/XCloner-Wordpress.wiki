@@ -33,6 +33,7 @@
 1. List backup content
 1. Encrypt/Decrypt a backup
 1. Delete a backup
+1. Manage a scheduled backup.
 
 ### Advanced backups
 1. Generate a differential backup
