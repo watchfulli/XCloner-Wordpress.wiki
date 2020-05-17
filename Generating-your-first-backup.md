@@ -8,6 +8,7 @@ In this document we will detail the basic process of generating a complete site 
 1. cdd
 ![Backup Options](https://user-images.githubusercontent.com/3446372/82135409-20564700-97c8-11ea-8898-c8a9e413b2fe.png)
 
+## Database Options
 1. ccc
 ![Database Options](https://user-images.githubusercontent.com/3446372/82135410-21877400-97c8-11ea-80b9-771694276f71.png)
 
