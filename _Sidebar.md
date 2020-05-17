@@ -3,7 +3,7 @@
 1. [System Requirements](https://github.com/watchfulli/XCloner-Wordpress/wiki/System-requirements)
 1. [Installing XCloner](https://github.com/watchfulli/XCloner-Wordpress/wiki/Installing-XCloner)
 1. [Generating your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Generating-your-first-backup)
-1. Scheduling your first backup
+1. [Scheduling your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Scheduling-your-first-backup)
 1. [Troubleshooting](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting)
 
 ### Restore a backup
