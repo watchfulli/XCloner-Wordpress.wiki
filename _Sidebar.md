@@ -6,6 +6,10 @@
 1. Scheduling your first backup
 1. [Troubleshooting](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting)
 
+### Restore a backup
+1. Restore on the same domain
+1. Restore on a different domain
+
 ### Optimizing XCloner
 1. General Options
 1. Mysql Options
@@ -28,10 +32,6 @@
 1. List backup content
 1. Encrypt/Decrypt a backup
 1. Delete a backup
-
-### Restore a backup
-1. Restore on the same domain
-1. Restore on a different domain
 
 ### Multisite backups
 1. Generating a multisite backup
