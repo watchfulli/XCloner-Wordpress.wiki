@@ -10,13 +10,13 @@
 1. Restore on the same domain
 1. Restore on a different domain
 
-### Optimizing XCloner
+### Optimize your backups
 1. General Options
 1. Mysql Options
 1. System Options
 1. Cleanup Options
 
-### Configuring remote storage 
+### Configure remote storage 
 1. FTP Storage
 1. SFTP Storage
 1. Amazon S3 Storage
@@ -33,7 +33,7 @@
 1. Encrypt/Decrypt a backup
 1. Delete a backup
 
-### Advanced
+### Advanced backups
 1. Generating a differential backup
 1. Restoring a differential backup
 1. Generating a multisite backup
