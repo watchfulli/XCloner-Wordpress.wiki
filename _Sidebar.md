@@ -33,7 +33,9 @@
 1. Encrypt/Decrypt a backup
 1. Delete a backup
 
-### Multisite backups
+### Advanced
+1. Generating a differential backup
+1. Restoring a differential backup
 1. Generating a multisite backup
 1. Restoring a multisite backup
 
