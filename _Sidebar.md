@@ -34,10 +34,10 @@
 1. Delete a backup
 
 ### Advanced backups
-1. Generating a differential backup
-1. Restoring a differential backup
-1. Generating a multisite backup
-1. Restoring a multisite backup
+1. Generate a differential backup
+1. Restore a differential backup
+1. Generate a multisite backup
+1. Restore a multisite backup
 
 ### XCloner Maintenance
 1. Upgrading XCloner
