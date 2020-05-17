@@ -13,12 +13,18 @@ In this document we will detail the basic process of generating a complete site 
 ## Step 2. Database Options
 1. Select the database(s) you would like to **include** in the backup archive. The database used for your WordPress site is pre-selected, but additional databases will be shown if they are available.
 1. You may also click the small triangular icon next to each database name to view the database tables in each database (only recommended for advanced users). All of the tables in the site database are pre-selected. All of the selected tables will be **included** in the backup archive. 
+1. Click the `Next` button at the bottom of the page.
 
 ![Database Options](https://user-images.githubusercontent.com/3446372/82135410-21877400-97c8-11ea-80b9-771694276f71.png)
 
-## Step 3. 
+## Step 3. Files Options
+1. By default, all of the files and folders in the root of your website's filesystem will be **included** in the backup archive. To exclude any files and/or folders, select them here (only recommended for advanced users). 
+1. Click the `Next` button at the bottom of the page.
 
 ![Files Options](https://user-images.githubusercontent.com/3446372/82135411-22200a80-97c8-11ea-9573-f6aa6fca2798.png)
 
-## Step 4. 
+## Step 4. Generate Backup
+1. Click the `Start Backup` button. Each step of creating the backup archive will be displayed.  
+1. Click the `Next` button at the bottom of the page.
+
 ![Completed Backup](https://user-images.githubusercontent.com/3446372/82135412-22b8a100-97c8-11ea-9ea8-d2868f4c5e78.png)
