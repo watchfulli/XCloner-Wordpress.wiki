@@ -18,7 +18,7 @@ In this document we will detail the basic process of generating a complete site 
 
 ![Database Options](https://user-images.githubusercontent.com/3446372/82135410-21877400-97c8-11ea-80b9-771694276f71.png)
 
-## Step 3. Exclude files as needed.
+## Step 3. Exclude files if needed.
 1. By default, all of the files and folders in the root of your website's filesystem will be **included** in the backup archive. To exclude any files and/or folders, select them here (only recommended for advanced users). 
 1. Click the `Next` button at the bottom of the page.
 
