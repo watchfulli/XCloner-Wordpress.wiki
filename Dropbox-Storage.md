@@ -27,7 +27,7 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
 1. (Optional) Specify the `Cleanup by Capacity`, the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature (files will not be removed based capacity).
 1. (Optional) Specify the `Keep backups taken on days`, the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. For example, entering `1` here will retain all backups created on the 1st day of each month. Multiple days may be listed as a comma-separated list.  `0` disables this feature (files will not be retained based on the date the backup was created).
 1. Click the `Verify` button to test the settings. If your `App secret` and `Access Token` are valid, you will see a `Dropbox connection is valid.` message at the top of the page. 
-1. Click the `Save Settings` button to complete Dropbox Configuration.
+1. Click the `Save Settings` button to complete Dropbox configuration.
 
 ![Dropbox settings in XCloner](https://user-images.githubusercontent.com/3446372/81959927-d3ab1a00-95d5-11ea-9ecb-62cd640e16bd.png)
 
