@@ -25,6 +25,7 @@
 1. Backblaze Storage
 1. WebDav Storage
 1. Google Drive Storage
+1. Auto-delete local backups
 
 ### Manage your backups
 1. Download a backup
