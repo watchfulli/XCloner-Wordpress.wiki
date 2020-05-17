@@ -1,7 +1,7 @@
 In this document we will detail the basic process of generating a complete site backup using the default settings.  
 
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Generate Backup`. 
-1. Review the default backup name. The following shortcodes ,may be used to dynamically modify the name:
+1. Review the default backup name. The following shortcodes may be used to dynamically modify the name:
    1. `[time]`: Use this shortcode to include the time the backup was performed.
    1. `[domain]`: Use this shortcode to include the domain where the backup was performed.
    1. `[hostname]`: Use this shortcode to include the hostname where the backup was performed.
