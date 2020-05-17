@@ -11,7 +11,8 @@ In this document we will detail the basic process of generating a complete site 
 ![Backup Options](https://user-images.githubusercontent.com/3446372/82135409-20564700-97c8-11ea-8898-c8a9e413b2fe.png)
 
 ## Step 2. Database Options
-1. ccc
+1. Select the database(s) you would like to **include** in the backup archive. The database used for your WordPress site is pre-selected, but additional databases will be shown if they are available.
+1. You may also click the small triangular icon next to each database name to view the database tables in each database (only recommended for advanced users). All of the tables in the site database are pre-selected. All of the selected tables will be **included** in the backup archive. 
 
 ![Database Options](https://user-images.githubusercontent.com/3446372/82135410-21877400-97c8-11ea-80b9-771694276f71.png)
 
