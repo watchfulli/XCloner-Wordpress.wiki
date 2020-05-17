@@ -35,12 +35,12 @@ Microsoft Azure Blob can be used as a remote destination for XCloner. Follow the
    1. `Azure Account Name`: The `Storage Account Name` specified above.
    1. `Azure Api Key`: One of the `Access keys` noted above.
    1. `Azure Container`: The `container name` noted above.
-1. (Optional) Specify the `Cleanup Days`, the maximum number of days that a file will be stored on Dropbox. `0` disables this feature (files will not be removed based on age).
+1. (Optional) Specify the `Cleanup Days`, the maximum number of days that a file will be stored on Azure. `0` disables this feature (files will not be removed based on age).
 1. (Optional) Specify the `Cleanup by Quantity`, the maximum number of backup archives to keep on the sever. `0` disables this feature (files will not be removed based the number of files).
 1. (Optional) Specify the `Cleanup by Capacity`, the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature (files will not be removed based capacity).
 1. (Optional) Specify the `Keep backups taken on days`, the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. For example, entering `1` here will retain all backups created on the 1st day of each month. Multiple days may be listed as a comma-separated list.  `0` disables this feature (files will not be retained based on the date the backup was created).
 1. Click the `Verify` button to test the settings. If the access credentials are valid, you will see the following message at the top of the page: `Azure BLOB connection is valid.`  
-1. Click the `Save Settings` button to complete Dropbox Configuration.
+1. Click the `Save Settings` button to complete Azure Blob configuration.
 
 ![Azure Blob settings in XCloner](https://user-images.githubusercontent.com/3446372/82134588-c0a76e00-97be-11ea-9853-99878494c90d.png)
 
