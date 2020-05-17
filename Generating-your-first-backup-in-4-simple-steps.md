@@ -25,6 +25,6 @@ In this document we will detail the basic process of generating a complete site 
 
 ## Step 4. Generate Backup
 1. Click the `Start Backup` button. Each step of creating the backup archive will be displayed.  
-1. Click the `Next` button at the bottom of the page.
+1. When the backup process is finished, a `Backup done.` message will appear. Congratulations, your first backup is complete!
 
 ![Completed Backup](https://user-images.githubusercontent.com/3446372/82135412-22b8a100-97c8-11ea-9ea8-d2868f4c5e78.png)
