@@ -10,3 +10,15 @@ When uploading, an `invalid_access_token` error is displayed. The full error mes
 ### Solutions
 1. Re-enter the `Access Token` in the Dropbox settings in XCloner.
 1. Create a new `App` in Dropbox and configure XCloner per the [Dropbox Storage documentation](https://github.com/watchfulli/XCloner-Wordpress/wiki/Dropbox-Storage).
+
+# WebDAV issues
+## connection error
+### Observed Behavior
+When adding a WebDAV remote storage destination, clicking the `Verify` button produces the following error message:
+
+`connection error: malformed`
+### Possible Causes
+1. Incorrect data in the `WebDAV Base Url` field.
+
+### Solutions
+1. Re-enter the data in the `WebDAV Base Url` field. Be sure to include the `https://` protocol. 
