@@ -15,7 +15,7 @@ The following cleanup options are available in XCloner:
 1. `Cleanup by Capacity`: This is the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature.
 1. `Keep backups taken on days`: This is the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. Multiple days may be listed as a comma-separated list.  `0` disables this feature.
 
-## Common Retention Policies/Use Cases
+## Example Use Cases
 We recommend that all backups be stored in multiple offsite locations. For the purposes of the following examples, we will use just one example: Dropbox. 
 ### Brochure site (rarely updated). 
 **Policy:** Weekly backups with 8-week retention. 
