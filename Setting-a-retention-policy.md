@@ -5,12 +5,52 @@ To implement the policy that best matches the needs of a site, XCloner uses a fl
 ## Add folders/containers before cleaning up 
 When cleaning up, XCloner will remove any TAR/TGZ file that exists in a storage location as long as they match the cleanup conditions (below). Because of this, you need to be careful not to store XCloner backup archives in the same location as other files. 
 
-To use Dropbox as an example, be sure that you specify a 
+To use Dropbox as an example, be sure that you specify a `Dropbox prefix` when you are configuring this [remote storage location[(https://github.com/watchfulli/XCloner-Wordpress/wiki/Dropbox-Storage).
 
-## Cleanup Options
-The following cleanup options are 
-1. (Optional) (Recommended) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above). 
-1. (Optional) Specify the `Cleanup Days`, the maximum number of days that a file will be stored on Dropbox. `0` disables this feature (files will not be removed based on age).
-1. (Optional) Specify the `Cleanup by Quantity`, the maximum number of backup archives to keep on the sever. `0` disables this feature (files will not be removed based the number of files).
-1. (Optional) Specify the `Cleanup by Capacity`, the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature (files will not be removed based capacity).
-1. (Optional) Specify the `Keep backups taken on days`, the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. For example, entering `1` here will retain all backups created on the 1st day of each month. Multiple days may be listed as a comma-separated list.  `0` disables this feature (files will not be retained based on the date the backup was created).
+## Cleanup conditions
+The following cleanup options are available in XCloner:
+1. `Delete Backup After Remote Storage Transfer`: This will delete all local copies of a backup once they have been transferred to a remote location.
+1. `Cleanup Days`: This is the maximum number of days that a file will be stored. `0` disables this feature.
+1. `Cleanup by Quantity`: This is the maximum number of backup archives to retain. `0` disables this feature.
+1. `Cleanup by Capacity`: This is the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature.
+1. `Keep backups taken on days`: This is the day(s) of the month for which backups will be retained regardless of the other cleanup options such as age, quantity, and capacity. Multiple days may be listed as a comma-separated list.  `0` disables this feature.
+
+## Common Retention Policies/Use Cases
+We recommend that all backups be stored in multiple offsite locations. For the purposes of the following examples, we will use just one example: Dropbox. 
+### Brochure site (rarely updated). 
+**Policy:** Weekly backups with 8-week retention. 
+1. Backup frequency: Once weekly, scheduled, full-site.
+1. `Delete Backup After Remote Storage Transfer`: Yes
+1. `Cleanup Days`: 56
+1. `Cleanup by Quantity`: 0
+1. `Cleanup by Capacity`: 0
+1. `Keep backups taken on days`: 0
+1. `Dropbox prefix`: policyname
+
+### Small business with weekly blog/news posts
+**Policy:** Daily file backups with 30-day retention, long-term monthly storage, and a maximum storage capacity of 2GB.
+1. Backup frequency: Once daily, scheduled, full-site.
+1. `Delete Backup After Remote Storage Transfer`: Yes
+1. `Cleanup Days`: 30
+1. `Cleanup by Quantity`: 0
+1. `Cleanup by Capacity`: 2000
+1. `Keep backups taken on days`: 1
+1. `Dropbox prefix`: policyname
+
+### E-commerce site with 100 orders per day
+**Policy 1:** Twice-daily database backups, long-term monthly storage, a maximum storage capacity of 2GB, and a maximum of 100 stored backups.
+1. Backup frequency: Twice daily, scheduled, database only.
+1. `Delete Backup After Remote Storage Transfer`: Yes
+1. `Cleanup Days`: 0
+1. `Cleanup by Quantity`: 100
+1. `Cleanup by Capacity`: 2000
+1. `Keep backups taken on days`: 1
+1. `Dropbox prefix`: policyname1
+**Policy 2:** Daily full-site backups with 14-day retention, long-term bi-monthly storage, and a maximum storage capacity of 4GB.
+1. Backup frequency: Once daily, scheduled, full-site.
+1. `Delete Backup After Remote Storage Transfer`: Yes
+1. `Cleanup Days`: 14
+1. `Cleanup by Quantity`: 0
+1. `Cleanup by Capacity`: 4000
+1. `Keep backups taken on days`: 1,15
+1. `Dropbox prefix`: policyname2
