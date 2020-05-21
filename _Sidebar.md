@@ -28,7 +28,7 @@
 1. Auto-delete local backups
 
 ### Manage your backups
-1. Cleaning up with quotas
+1. [Setting a retention policy](https://github.com/watchfulli/XCloner-Wordpress/wiki/Setting-a-retention-policy)
 1. Download a backup
 1. Upload a backup to remote storage
 1. List backup content
