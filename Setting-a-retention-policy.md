@@ -46,6 +46,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Cleanup by Capacity`: 2000
 1. `Keep backups taken on days`: 1
 1. `Dropbox prefix`: policyname1
+
 **Policy 2:** Daily full-site backups with 14-day retention, long-term bi-monthly storage, and a maximum storage capacity of 4GB.
 1. Backup frequency: Once daily, scheduled, full-site.
 1. `Delete Backup After Remote Storage Transfer`: Yes
