@@ -3,9 +3,9 @@ Having reliable backups is critical component for all website owners and maintai
 To implement the policy that best matches the needs of a site, XCloner uses a flexible `Cleanup` system that can automatically delete obsolete or stale backups from your local system or from remote storage location(s).
 
 ## Add folders/containers before cleaning up 
-When cleaning up, XCloner will remove any TAR/TGZ file that exists in a storage location as long as they match the cleanup conditions (below). Because of this, you need to be careful not to store XCloner backup archives in the same location as other files. 
+When cleaning up, XCloner will remove any file with a `TAR` or `TGZ` file extension that exists in a storage location as long as they match the cleanup conditions (below). Because of this, you need to be careful not to store XCloner backup archives in the same location as other files. 
 
-To use Dropbox as an example, be sure that you specify a `Dropbox prefix` when you are configuring this [remote storage location[(https://github.com/watchfulli/XCloner-Wordpress/wiki/Dropbox-Storage).
+To use Dropbox as an example, be sure that you specify a `Dropbox prefix` when you are configuring this [remote storage location[(https://github.com/watchfulli/XCloner-Wordpress/wiki/Dropbox-Storage). This will keep all your backup archives and the cleanup functions isolated to a unique location.
 
 ## Cleanup conditions
 The following cleanup options are available in XCloner:
