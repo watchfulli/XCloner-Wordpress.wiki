@@ -21,7 +21,7 @@ Dropbox can be used as a remote destination for XCloner. Follow the steps below 
 ## Step 3 — Configure XCloner
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Remote Storage`. 
 1. Select `Dropbox Storage` and enter the `Access Token` and `App Secret` noted in Step 2, above. 
-1. (Optional) (Recommended) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above). 
+1. (Optional but **Recommended**) Specify a `Dropbox Prefix`. This will be the sub-folder where your backups are stored. If left blank, backups will be stored in the root folder of the Dropbox app (see Step 1, above). 
 1. (Optional) Specify the `Cleanup Days`, the maximum number of days that a file will be stored on Dropbox. `0` disables this feature (files will not be removed based on age).
 1. (Optional) Specify the `Cleanup by Quantity`, the maximum number of backup archives to keep on the sever. `0` disables this feature (files will not be removed based the number of files).
 1. (Optional) Specify the `Cleanup by Capacity`, the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature (files will not be removed based capacity).
