@@ -23,7 +23,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 56
 1. `Cleanup by Quantity`: 0
-1. `Cleanup by Capacity`: 0
+1. `Cleanup by Capacity` (MB): 0
 1. `Keep backups taken on days`: 0
 1. `Dropbox prefix`: policyname
 
@@ -33,7 +33,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 30
 1. `Cleanup by Quantity`: 0
-1. `Cleanup by Capacity`: 2000
+1. `Cleanup by Capacity` (MB): 2000
 1. `Keep backups taken on days`: 1
 1. `Dropbox prefix`: policyname
 
@@ -43,7 +43,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 0
 1. `Cleanup by Quantity`: 100
-1. `Cleanup by Capacity`: 2000
+1. `Cleanup by Capacity` (MB): 2000
 1. `Keep backups taken on days`: 1
 1. `Dropbox prefix`: policyname1
 
@@ -52,6 +52,6 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 14
 1. `Cleanup by Quantity`: 0
-1. `Cleanup by Capacity`: 4000
+1. `Cleanup by Capacity` (MB): 4000
 1. `Keep backups taken on days`: 1,15
 1. `Dropbox prefix`: policyname2
