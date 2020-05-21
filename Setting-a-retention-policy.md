@@ -28,7 +28,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Dropbox prefix`: policyname
 
 ### Small business with weekly blog/news posts
-**Policy:** Daily file backups with 30-day retention, long-term monthly storage, and a maximum storage capacity of 2GB.
+**Policy:** Daily file backups with 30-day retention, long-term monthly storage (1st of each month), and a maximum storage capacity of 2GB.
 1. Backup frequency: Once daily, scheduled, full-site.
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 30
@@ -38,7 +38,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Dropbox prefix`: policyname
 
 ### E-commerce site with 100 orders per day
-**Policy 1:** Twice-daily database backups, long-term monthly storage, a maximum storage capacity of 2GB, and a maximum of 100 stored backups.
+**Policy 1:** Twice-daily database backups, long-term monthly storage (1st of each month), a maximum storage capacity of 2GB, and a maximum of 100 stored backups.
 1. Backup frequency: Twice daily, scheduled, database only.
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 0
@@ -47,7 +47,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 1. `Keep backups taken on days`: 1
 1. `Dropbox prefix`: policyname1
 
-**Policy 2:** Daily full-site backups with 14-day retention, long-term bi-monthly storage, and a maximum storage capacity of 4GB.
+**Policy 2:** Daily full-site backups with 14-day retention, long-term bi-monthly storage (1st and 15th of each month), and a maximum storage capacity of 4GB.
 1. Backup frequency: Once daily, scheduled, full-site.
 1. `Delete Backup After Remote Storage Transfer`: Yes
 1. `Cleanup Days`: 14
