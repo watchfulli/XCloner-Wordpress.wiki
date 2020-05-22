@@ -7,7 +7,7 @@ Before proceeding, you will need an XCloner backup.
 
 To familiarize yourself with the restoration process, we recommended generating a full site backup as described in the [Creating your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Generating-your-first-backup-in-4-simple-steps) documentation.
 
-# Step B. Restore files
+# Step B. Restore files & database
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Restore Backup`. 
 1. Click the `Check Connection` button to open the `Restore Files` dialog. 
 1. Select a backup archive from the `Restore Backup Archive` dropdown. If no backups are available, return to Step A, above. 
