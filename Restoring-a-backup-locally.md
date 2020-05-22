@@ -16,8 +16,11 @@ To familiarize yourself with the restoration process, we recommended generating 
    1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
    1. `Only Uploads`: Restore the files in the `wp-content/uploads` folder.
    1. `Only Themes`: Restore the files in the `wp-content/themes` folder.
-   1. `Only Database Backup`: Skip the file restore step entirely.
 ![Select the files to restore](https://user-images.githubusercontent.com/3446372/82689487-290fa880-9c20-11ea-803e-db11d86830a2.png)
-1. Click the `Restore` button. When the progress indicator displays the `Done` message, click the `Skip Next` button to display the `Restore Database` dialog.
+1. Click the `Restore` button.
+1. When the progress indicator displays the `Done` message, select the `Only Database Backup` option. Click the `Restore` button again to extract the database.
+1. sss
+click the `Skip Next` button to display the `Restore Database` dialog.
+
 1. Since you are only restoring files, in this step, click `Skip Next` button to display the `Finishing Up` dialog. 
 1. Click the `Finish` button to complete the restore process. The default `Finishing Up` parameters can be left untouched.
