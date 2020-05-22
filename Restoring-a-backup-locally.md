@@ -10,12 +10,13 @@ To familiarize yourself with the restoration process, we recommended generating 
 # Step B. Restore files and/or database
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Restore Backup`. 
 1. Click the `Check Connection` button to open the `File Restore` dialog. 
+1. Select a backup archive from the `Restore Backup Archive` dropdown. If no backups are available, return to Step A, above. 
 1. Choose the files you wish to restore (`Restore All File` is not an option when performing a local restore): 
    1. `Only wp-content`: Restore the files in the `wp-content` folder.
    1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
    1. `Only Uploads`: Restore the files in the `wp-content/uploads` folder.
    1. `Only Themes`: Restore the files in the `wp-content/themes` folder.
    1. `Only Database Backup`: Skip the file restore step entirely.
-![Select the files to restore](https://user-images.githubusercontent.com/3446372/82688020-c61d1200-9c1d-11ea-838d-74a1bcbb77d6.png)
+![Select the files to restore](https://user-images.githubusercontent.com/3446372/82689327-e3eb7680-9c1f-11ea-9940-6ca7b342696e.png)
 1. aa
 
