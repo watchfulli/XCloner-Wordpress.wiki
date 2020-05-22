@@ -7,8 +7,8 @@
 1. [Troubleshooting](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting)
 
 ### Restore a backup
-1. Restore on the same domain
-1. Restore on a different domain
+1. [Restore locally](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-locally)
+1. Restore remotely
 
 ### Optimize your backups
 1. General Options
