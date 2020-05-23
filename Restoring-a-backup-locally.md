@@ -23,7 +23,8 @@ To familiarize yourself with the restoration process, we recommended generating 
 1. Review the database connection details and ensure that:
    1. The desired database backup is selected. 
    1. The `Source Home Url` and `Target Home Url` are the same.
+![Restore database parameters](https://user-images.githubusercontent.com/3446372/82734459-b581a000-9ce0-11ea-91bc-5d767edc076b.png)
 1. Click the Restore button to restore the database.
 1. When the progress indicator displays the `Done` message, click the `Skip Next` button to display the `Finishing up` dialog.
 1. Click the `Finish` button to complete the restore process. The default `Finishing Up` parameters can be left untouched.
-![Restore database parameters](https://user-images.githubusercontent.com/3446372/82734459-b581a000-9ce0-11ea-91bc-5d767edc076b.png)
+![Finish the restore process](https://user-images.githubusercontent.com/3446372/82734898-76088300-9ce3-11ea-9b7e-d1bdc3eb81ad.png)
