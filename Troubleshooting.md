@@ -9,6 +9,17 @@ Once logging is enabled, attempt to generate a backup. When the process is compl
 # Using the restore logs
 XCloner logs the restore steps by default. To troubleshoot problems with a restoration, review the `restore.log` file. This file can be found in the folder specified in the `Backup Storage Location` (XCloner settings). 
 
+# Restore Issues
+## No database is available
+### Observed behavior
+During a restore, no database is available on the `Restore Database` dialog. 
+### Possible Causes
+1. The backup archive selected at the start of the restore process does not contain any database information.
+1. The database information was not extracted from the backup archive.  
+### Solutions
+1. Verify that the backup archive includes a database backup. One way to do this is to download the backup, extract it to your PC, and look for folder in the root of the archive named `xcloner-xxxxx`. Open this folder and verify the presence of a file named: `database-backup.sql`. If this file does not exist, you'll need to create and use a new backup. 
+2. When restoring the files, choose the `Only Database Backup` option and click `Restore`. This step will place a `xcloner-xxxxx` folder in the root of the site you are restoring to. Open this folder and verify the presence of a file named: `database-backup.sql`.
+
 # Dropbox issues
 ## invalid_access_token when uploading
 ### Observed Behavior
