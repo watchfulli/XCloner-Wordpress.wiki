@@ -39,6 +39,7 @@ Before we can perform the remote restore, we need to connect the local and remot
 1. Check that `xcloner_restore.php` is publicly accessible by loading the file URL in your browser. For example: `https://domain.com/xcloner_restore.php`. The following message should be displayed in your browser: `{"status":"404","statusText":"Could not run restore script, sent HASH is empty!","error":true,"message":"Could not run restore script, sent HASH is empty!"}`. **Although this message looks like an error, it is part of our security features to help reduce unauthorized site restorations.**
 
 1. Return to the backend of the local WordPress site where you downloaded the restore script. Enter the xcloner_restore.php URL in the `Step 6` field and click the `Check Connection` button. If the connection is working well, you will see the `Upload Local Backup Archive To Target Host` dialog.
+
 ![Check connection to remote site](https://user-images.githubusercontent.com/3446372/82828355-79804380-9e76-11ea-9c91-22d72ebdec3c.png)
 
 1. In the `Upload Local Backup Archive To Target Host` dialog, choose the backup you wish to restore and click the `Upload` button. 
