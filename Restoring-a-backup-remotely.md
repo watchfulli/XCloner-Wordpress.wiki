@@ -37,8 +37,7 @@ Before we can perform the remote restore, we need to connect the local and remot
 1. When the upload progress indicator displays the `Done` message, select the `Skip Next` button to proceed to the files and database restoration step.
 
 # Step D. Restore files & database
-1. Click the `Check Connection` button to open the `Restore Files` dialog. 
-1. Select a backup archive from the `Restore Backup Archive` dropdown. If no backups are available, return to Step A, above. 
+1. On the `Restore Files Backup Available On Target Location` dialog the uploaded backup from the prior step should be pre-selected. Verify the name and date of the backup. If no backups are available, return to Step B, above. 
 1. Choose the files you wish to restore: 
    1. `Only wp-content`: Restore the files in the `wp-content` folder.
    1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
