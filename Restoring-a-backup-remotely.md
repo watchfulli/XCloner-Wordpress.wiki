@@ -37,15 +37,17 @@ Before we can perform the remote restore, we need to connect the local and remot
 1. When the upload progress indicator displays the `Done` message, select the `Skip Next` button to proceed to the files and database restoration step.
 
 # Step D. Restore files & database
-1. On the `Restore Files Backup Available On Target Location` dialog the uploaded backup from the prior step should be pre-selected. Verify the name and date of the backup. If no backups are available, return to Step B, above. 
+1. On the `Restore Files Backup Available On Target Location` dialog the uploaded backup from the prior step should be pre-selected. Verify the name and date of the backup. If no backups are available, return to Step C, above. 
+1. Verify the `Restore Target Path`. This is the absolute path of the remote website. 
 1. Choose the files you wish to restore: 
+   1.  `Restore All Files`: Restore all the files in the selected backup archive. 
    1. `Only wp-content`: Restore the files in the `wp-content` folder.
    1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
    1. `Only Uploads`: Restore the files in the `wp-content/uploads` folder.
    1. `Only Themes`: Restore the files in the `wp-content/themes` folder.
-   1.  Note: `Restore All Files` is not an option when performing a local restore. Use a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) to use this feature.
-![Select the files to restore](https://user-images.githubusercontent.com/3446372/82689487-290fa880-9c20-11ea-803e-db11d86830a2.png)
 1. Click the `Restore` button.
+![Restore files remotely](https://user-images.githubusercontent.com/3446372/82832732-9110f980-9e81-11ea-8647-c6c1277dace5.png)
+
 1. When the progress indicator displays the `Done` message, select the `Only Database Backup` option. Click the `Restore` button again to extract the database.
 1. Click the `Skip Next` button to display the `Restore Database` dialog.
 1. Review the database connection details and ensure that:
