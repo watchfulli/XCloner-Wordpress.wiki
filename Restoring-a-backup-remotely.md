@@ -6,5 +6,5 @@ As the name suggests, XCloner was designed to clone a website from one location 
 
 We refer to all of these types of restorations as `remote restore` since the `local` backup archive (on the source website) is sent to a `remote` second site (the target website).
 
-# Remote restore advantages
+# Why use remote restore?
 The main advantage of using a remote restore is that the entire site and database can be restored. Contrast this to local restores where [only some files/folders can be restored[(https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-locally). 
