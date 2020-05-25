@@ -15,5 +15,7 @@ To complete a remote restore, you will need the following details:
 2. FTP credentials for the remote site or another way to access the remote file system (e.g. `file manager` in cPanel).
 3. Database credentials and host information for the remote site.
 
+A working WordPress website is not required.
+
 # Step B. Create a local backup
 Before proceeding, you will need an XCloner backup on the local website.
