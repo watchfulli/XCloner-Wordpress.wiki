@@ -22,16 +22,20 @@ Before proceeding, you will need an XCloner backup on the local website.
 
 To familiarize yourself with the remote restoration process, we recommended generating a full site backup as described in the [Creating your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Generating-your-first-backup-in-4-simple-steps) documentation.
 
-# Step C. Upload restore script to remote site
-Before we can perform the remote restore, we need to connect the local and remote sites. This is accomplished by downloading a secure copy of the restore script from the local site, and then uploading that to the remote site. 
+# Step C. Connect the local and remote sites
+Before we can perform the remote restore, we need to connect the local and remote sites. This is accomplished by downloading a secure copy of the restore script from the local site and then uploading the script to the remote site. 
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Restore Backup`. 
-1. In Step 2 of instructions, locate and click the link to download the restore script.
-* **Note: For improved security the restore script and backup archive must be obtained from the same site.**
-1. 
-1. 
-1. 
+1. In Step 2 of instructions, locate and click the link to download the restore script (see below). When prompted, save the `xcloner-restore.tgz` file to your PC.
+1. On your PC, extract the `xcloner-restore.tgz` file. Upload the following files to the root of your remote site:
+   1. `xcloner_restore.php`
+   1. `vendor.phar`
+1. Check that `xcloner_restore.php` is publicly accessible by loading the file url in your browser. For example: `https://domain.com/xcloner_restore.php`. The following message should be displayed in your browser: 
+   `{"status":"404","statusText":"Could not run restore script, sent HASH is empty!","error":true,"message":"Could not run restore script, sent HASH is empty!"}`
+   **Although this message looks like an error, it is part of our security features. The restore script and backup archive must be obtained from the same site.**
+1. sss
+![Check connection to remote site](https://user-images.githubusercontent.com/3446372/82828355-79804380-9e76-11ea-9c91-22d72ebdec3c.png)
 
-
+https://demo.presswatcher.com/31/xcloner_restore.php
 
 # Step B. Restore files & database
 1. Click the `Check Connection` button to open the `Restore Files` dialog. 
