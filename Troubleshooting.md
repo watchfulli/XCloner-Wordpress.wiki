@@ -26,7 +26,7 @@ When performing a [remote restore](https://github.com/watchfulli/XCloner-Wordpre
 The remote site is protected by Apache's basic authentication (htpasswd).
 ### Solution(s)
 1. Disable basic authentication.
-2. Add the basic authentication credentials to the `xcloner_restore.php` script URL when connecting to the remote site. E.g.: `https://user:password@domain.com/xcloner_restore.php` 
+2. Add the basic authentication credentials to the `xcloner_restore.php` script URL when connecting to the remote site. E.g. `https://user:password@domain.com/xcloner_restore.php` 
 
 ## No database is available
 ### Observed behavior
