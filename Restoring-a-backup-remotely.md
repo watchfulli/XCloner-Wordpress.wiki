@@ -14,8 +14,9 @@ To complete a remote restore, you will need the following details:
 
 1. The URL to the remote site. If the remote site is a local development environment on your PC, you can use a free dynamic DNS service to create a publicly-accessible URL. 
 
-2. FTP credentials for the remote site or another way to access the remote file system (e.g. `file manager` in cPanel).
-3. Database credentials and host information for the remote site.
+1. FTP credentials for the remote site or another way to access the remote file system (e.g. `file manager` in cPanel).
+
+1. Database credentials and host information for the remote site.
 
 A working WordPress website is not required at the remote site/host.
 
