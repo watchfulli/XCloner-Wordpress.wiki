@@ -8,7 +8,7 @@
 
 ### Restore a backup
 1. [Restore locally](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-locally)
-1. [Restore remotely](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely)
+1. [Restore remotely (site sync)](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely)
 
 ### Optimize your backups
 1. General Options
