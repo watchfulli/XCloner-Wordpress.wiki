@@ -1,6 +1,9 @@
 # Table of Contents
 - [Using the logs](#using-the-logs)
 - [Restore Issues](#restore-issues)
+   * [Could not run restore script](#could-not-run-restore-script-sent-hash-is-empty)
+   * 
+   * 
 - [Dropbox issues](#dropbox-issues)
 - [WebDAV issues](#webdav-issues)
 
