@@ -11,11 +11,12 @@ To familiarize yourself with the restoration process, we recommended generating 
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Restore Backup`. 
 1. Click the `Check Connection` button to open the `Restore Files` dialog. 
 1. Select a backup archive from the `Restore Backup Archive` dropdown. If no backups are available, return to Step A, above. 
-1. Choose the files you wish to restore (`Restore All Files` is not an option when performing a local restore. Use a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) instead.): 
+1. Choose the files you wish to restore: 
    1. `Only wp-content`: Restore the files in the `wp-content` folder.
    1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
    1. `Only Uploads`: Restore the files in the `wp-content/uploads` folder.
    1. `Only Themes`: Restore the files in the `wp-content/themes` folder.
+   1.  Note: `Restore All Files` is not an option when performing a local restore. Use a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) instead.
 ![Select the files to restore](https://user-images.githubusercontent.com/3446372/82689487-290fa880-9c20-11ea-803e-db11d86830a2.png)
 1. Click the `Restore` button.
 1. When the progress indicator displays the `Done` message, select the `Only Database Backup` option. Click the `Restore` button again to extract the database.
