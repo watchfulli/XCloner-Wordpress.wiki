@@ -1,22 +1,14 @@
-- [Using the backup logs](#using-the-backup-logs)
-  * [Sub-heading](#sub-heading)
-    + [Sub-sub-heading](#sub-sub-heading)
-- [Heading](#heading-1)
-  * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
-  * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
+- [Using the logs](#using-the-logs)
 
-# Using the backup logs
+# Using the logs
+## Backup logs
 XCloner has a robust logging feature (disabled by default) that will help when troubleshooting backup problems. 
-## Enable logging
+### Enable logging
 Enable logging by activating the feature in the XCloner `General Options` area of the settings. 
 ![Enable Logging](https://user-images.githubusercontent.com/3446372/82555134-d3a69f00-9b2c-11ea-86d7-6d60a27faa6a.png)
-## Review the logs
+### Review the logs
 Once logging is enabled, attempt to generate a backup. When the process is complete (even if the backup fails), visit the XCloner `Dashboard` and click `XCloner Debugger` tab. Review each step of the backup process to look for details on the errors that may be interfering with backup completion.  
-
-# Using the restore logs
+## Restore logs
 XCloner logs the restore steps by default. To troubleshoot problems with a restoration, review the `restore.log` file. This file can be found in the folder specified in the `Backup Storage Location` (XCloner settings). 
 
 # Restore Issues
