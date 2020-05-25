@@ -34,7 +34,7 @@ Before we can perform the remote restore, we need to connect the local and remot
 ![Check connection to remote site](https://user-images.githubusercontent.com/3446372/82828355-79804380-9e76-11ea-9c91-22d72ebdec3c.png)
 1. In the `Upload Local Backup Archive To Target Host` dialog, choose the backup you wish to restore and click the `Upload` button. 
 ![Upload a backup](https://user-images.githubusercontent.com/3446372/82830277-df6eca00-9e7a-11ea-9b5f-013c846518cb.png)
-1. When the upload progress indicator displays the `Done` message, select the `Skip Next button` to proceed to the files and database restoration step.
+1. When the upload progress indicator displays the `Done` message, select the `Skip Next` button to proceed to the files and database restoration step.
 
 # Step D. Restore files & database
 1. Click the `Check Connection` button to open the `Restore Files` dialog. 
