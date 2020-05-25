@@ -11,7 +11,7 @@ The main advantage of using a remote restore is that the entire site and databas
 
 # Step A. Prepare the remote site
 To complete a remote restore, you will need the following details:
-1. URL to the remote site. If the remote site is a local development environment on your PC, you can use a free dynamic DNS service to create a publicly-accessible URL. 
+1. The URL to the remote site. If the remote site is a local development environment on your PC, you can use a free dynamic DNS service to create a publicly-accessible URL. 
 2. FTP credentials for the remote site or another way to access the remote file system (e.g. `file manager` in cPanel).
 3. Database credentials and host information for the remote site.
 
@@ -19,3 +19,37 @@ A working WordPress website is not required.
 
 # Step B. Create a local backup
 Before proceeding, you will need an XCloner backup on the local website.
+
+To familiarize yourself with the remote restoration process, we recommended generating a full site backup as described in the [Creating your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Generating-your-first-backup-in-4-simple-steps) documentation.
+
+# Step C. Upload restore script to remote site
+Before we can perform the remote restore, we need to connect the local and remote sites. This is accomplished by downloading a secure copy of the restore script from the local site, and then uploading that to the remote site. 
+1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Restore Backup`. 
+1. In Step 2 of instructions, locate and click the link to download the restore script. **Note: For improved security the restore script and backup archive must be obtained from the same site.**
+1. 
+1. 
+1. 
+
+
+
+# Step B. Restore files & database
+1. Click the `Check Connection` button to open the `Restore Files` dialog. 
+1. Select a backup archive from the `Restore Backup Archive` dropdown. If no backups are available, return to Step A, above. 
+1. Choose the files you wish to restore: 
+   1. `Only wp-content`: Restore the files in the `wp-content` folder.
+   1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
+   1. `Only Uploads`: Restore the files in the `wp-content/uploads` folder.
+   1. `Only Themes`: Restore the files in the `wp-content/themes` folder.
+   1.  Note: `Restore All Files` is not an option when performing a local restore. Use a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) to use this feature.
+![Select the files to restore](https://user-images.githubusercontent.com/3446372/82689487-290fa880-9c20-11ea-803e-db11d86830a2.png)
+1. Click the `Restore` button.
+1. When the progress indicator displays the `Done` message, select the `Only Database Backup` option. Click the `Restore` button again to extract the database.
+1. Click the `Skip Next` button to display the `Restore Database` dialog.
+1. Review the database connection details and ensure that:
+   1. The desired database backup is selected. 
+   1. The `Source Home Url` and `Target Home Url` are the same.
+![Restore database parameters](https://user-images.githubusercontent.com/3446372/82734459-b581a000-9ce0-11ea-91bc-5d767edc076b.png)
+1. Click the `Restore` button to restore the database.
+1. When the progress indicator displays the `Done` message, click the `Skip Next` button to display the `Finishing up` dialog.
+1. Click the `Finish` button to complete the restore process. The default `Finishing Up` parameters can be left untouched.
+![Finish the restore process](https://user-images.githubusercontent.com/3446372/82734898-76088300-9ce3-11ea-9b7e-d1bdc3eb81ad.png)
