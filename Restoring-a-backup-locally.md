@@ -16,7 +16,7 @@ To familiarize yourself with the restoration process, we recommended generating 
    1. `Only Plugins`: Restore the files in the `wp-content/plugins` folder.
    1. `Only Uploads`: Restore the files in the `wp-content/uploads` folder.
    1. `Only Themes`: Restore the files in the `wp-content/themes` folder.
-   1.  Note: `Restore All Files` is not an option when performing a local restore. Use a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) instead.
+   1.  Note: `Restore All Files` is not an option when performing a local restore. Use a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) to use this feature.
 ![Select the files to restore](https://user-images.githubusercontent.com/3446372/82689487-290fa880-9c20-11ea-803e-db11d86830a2.png)
 1. Click the `Restore` button.
 1. When the progress indicator displays the `Done` message, select the `Only Database Backup` option. Click the `Restore` button again to extract the database.
