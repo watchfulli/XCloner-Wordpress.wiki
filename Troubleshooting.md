@@ -10,6 +10,14 @@ Once logging is enabled, attempt to generate a backup. When the process is compl
 XCloner logs the restore steps by default. To troubleshoot problems with a restoration, review the `restore.log` file. This file can be found in the folder specified in the `Backup Storage Location` (XCloner settings). 
 
 # Restore Issues
+## Could not run restore script, sent HASH is empty
+### Observed behavior
+When accessing the restore script directly, the following error is displayed: `{"status":"404","statusText":"Could not run restore script, sent HASH is empty!","error":true,"message":"Could not run restore script, sent HASH is empty!"}`. 
+### Possible Causes
+The restore script is not meant to be accessed directly. 
+### Solutions
+Access the restore script from XCloner as described in the [Restoring a backup remotely documentation](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely).
+
 ## No database is available
 ### Observed behavior
 During a restore, no database is available on the `Restore Database` dialog. 
