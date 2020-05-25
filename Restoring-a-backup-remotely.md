@@ -62,13 +62,14 @@ Before we can perform the remote restore, we need to connect the local and remot
 1. Click the `Restore` button.
 ![Restore files remotely](https://user-images.githubusercontent.com/3446372/82832732-9110f980-9e81-11ea-8647-c6c1277dace5.png)
 
-1. When the progress indicator displays the `Done` message, select the `Only Database Backup` option. Click the `Restore` button again to extract the database.
-1. Click the `Skip Next` button to display the `Restore Database` dialog.
+1. When the progress indicator displays the `Done` message, click the `Skip Next` button to display the `Restore Target Database` dialog.
 
 1. Review the database connection details and ensure that:
    1. The desired database backup is selected. 
-   1. The `Source Home Url` and `Target Home Url` are the same.
-![Restore database parameters](https://user-images.githubusercontent.com/3446372/82734459-b581a000-9ce0-11ea-91bc-5d767edc076b.png)
+   1. The `Source Home Url` matches the local site. 
+   1. The `Target Home Url` matches the remote site.
+   1. Accurate credentials are supplied for the remote database. **Tip:** Target host name is often `localhost`. 
+![Remote database details](https://user-images.githubusercontent.com/3446372/82837061-a9871100-9e8d-11ea-9fb1-dd507590f396.png)
 
 1. Click the `Restore` button to restore the database.
 1. When the progress indicator displays the `Done` message, click the `Skip Next` button to display the `Finishing up` dialog.
