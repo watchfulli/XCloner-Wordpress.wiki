@@ -2,8 +2,8 @@
 - [Using the logs](#using-the-logs)
 - [Restore Issues](#restore-issues)
    * [Could not run restore script](#could-not-run-restore-script-sent-hash-is-empty)
-   * 
-   * 
+   * [CURL communication error](#curl-communication-error-with-the-restore-host)
+   * [No database available](#no-database-is-available)
 - [Dropbox issues](#dropbox-issues)
 - [WebDAV issues](#webdav-issues)
 
