@@ -18,6 +18,16 @@ The restore script is not meant to be accessed directly.
 ### Solutions
 Access the restore script from XCloner as described in the [Restoring a backup remotely documentation](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely).
 
+## CURL communication error with the restore host
+### Observed behavior
+When performing a [remote restore](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely) the following error is displayed when trying to upload a backup to the remote host: `CURL communication error with the restore host. We have received no valid response from the remote host`. 
+![Curl Error](https://user-images.githubusercontent.com/3446372/82831008-d8e15200-9e7c-11ea-9d1e-0530eb68a495.png)
+### Possible Cause(s)
+The remote site is protected by Apache's basic authentication (htpasswd).
+### Solution(s)
+1. Disable basic authentication.
+2. Add the basic authentication credentials to the `xcloner_restore.php` script URL when connecting to the remote site. E.g.: `https://user:password@domain.com/xcloner_restore.php` 
+
 ## No database is available
 ### Observed behavior
 During a restore, no database is available on the `Restore Database` dialog. 
