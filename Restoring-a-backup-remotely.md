@@ -72,7 +72,8 @@ Before we can perform the remote restore, we need to connect the local and remot
 ![Remote database details](https://user-images.githubusercontent.com/3446372/82837061-a9871100-9e8d-11ea-9fb1-dd507590f396.png)
 
 1. Click the `Restore` button to restore the database.
+
 1. When the progress indicator displays the `Done` message, click the `Skip Next` button to display the `Finishing up` dialog.
 
-1. Click the `Finish` button to complete the restore process. The default `Finishing Up` parameters can be left untouched.
-![Finish the restore process](https://user-images.githubusercontent.com/3446372/82734898-76088300-9ce3-11ea-9b7e-d1bdc3eb81ad.png)
+1. Click the `Finish` button to complete the restore process. The default `Finishing Up` parameters can be left untouched, but we recommend that you enable the `Delete Restore Script` parameter.
+![Finish the restore process](https://user-images.githubusercontent.com/3446372/82840728-48653a80-9e99-11ea-8b9e-1948c4976a52.png)
