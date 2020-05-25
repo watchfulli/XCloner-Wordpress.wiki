@@ -26,7 +26,7 @@ To familiarize yourself with the remote restoration process, we recommended gene
 Before we can perform the remote restore, we need to connect the local and remote sites. This is accomplished by downloading a secure copy of the restore script from the local site, and then uploading that to the remote site. 
 1. Log in to the backend of your WordPress site. From the left menu, select `Site Backup > Restore Backup`. 
 1. In Step 2 of instructions, locate and click the link to download the restore script.
-   * **Note: For improved security the restore script and backup archive must be obtained from the same site.**
+* **Note: For improved security the restore script and backup archive must be obtained from the same site.**
 1. 
 1. 
 1. 
