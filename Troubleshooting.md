@@ -48,6 +48,15 @@ During a restore, no database is available on the `Restore Database` dialog.
 1. Verify that the backup archive includes a database backup. One way to do this is to download the backup, extract it to your PC, and look for folder in the root of the archive named `xcloner-xxxxx`. Open this folder and verify the presence of a file named: `database-backup.sql`. If this file does not exist, you'll need to create and use a new backup. 
 2. When restoring the files, choose the `Only Database Backup` option and click `Restore`. This step will place a `xcloner-xxxxx` folder in the root of the site you are restoring to. Open this folder and verify the presence of a file named: `database-backup.sql`.
 
+## autoload.php does not exist
+### Observed behavior
+During a restore, you may  see this error: `File "vendor/autoload.php" does not exists, please extract the vendor.tgz archive on the server or enable PHP Phar module!`
+### Possible cause(s)
+The PHP Phar module is not installed/enabled.
+### Possible solution(s)
+1. Install and enable the PHP Phar module.
+2. When uploading the restore script, upload all the files and folders including the 'vendor' folder. 
+
 # Dropbox issues
 ## invalid_access_token when uploading
 ### Observed Behavior
