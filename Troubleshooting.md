@@ -1,4 +1,8 @@
+# Table of Contents
 - [Using the logs](#using-the-logs)
+- [Restore Issues](#restore-issues)
+- Dropbox issues (#dropbox-issues)
+- [WebDAV issues](#webdav-issues)
 
 # Using the logs
 ## Backup logs
