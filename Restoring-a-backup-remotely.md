@@ -15,7 +15,7 @@ To complete a remote restore, you will need the following details:
 2. FTP credentials for the remote site or another way to access the remote file system (e.g. `file manager` in cPanel).
 3. Database credentials and host information for the remote site.
 
-A working WordPress website is not required.
+A working WordPress website is not required at the remote site/host.
 
 # Step B. Create a local backup
 Before proceeding, you will need an XCloner backup on the local website.
@@ -32,10 +32,11 @@ Before we can perform the remote restore, we need to connect the local and remot
 1. Check that `xcloner_restore.php` is publicly accessible by loading the file URL in your browser. For example: `https://domain.com/xcloner_restore.php`. The following message should be displayed in your browser: `{"status":"404","statusText":"Could not run restore script, sent HASH is empty!","error":true,"message":"Could not run restore script, sent HASH is empty!"}`. **Although this message looks like an error, it is part of our security features to help reduce unauthorized site restorations.**
 1. Return to the backend of the local WordPress site where you downloaded the restore script. Enter the xcloner_restore.php URL in the `Step 6` field and click the `Check Connection` button. If the connection is working well, you will see the `Upload Local Backup Archive To Target Host` dialog.
 ![Check connection to remote site](https://user-images.githubusercontent.com/3446372/82828355-79804380-9e76-11ea-9c91-22d72ebdec3c.png)
-1. In the `Upload Local Backup Archive To Target Host` dialog, choose the backup you wish to restore.
+1. In the `Upload Local Backup Archive To Target Host` dialog, choose the backup you wish to restore and click the `Upload` button. 
 ![Upload a backup](https://user-images.githubusercontent.com/3446372/82830277-df6eca00-9e7a-11ea-9b5f-013c846518cb.png)
+1. When the upload progress indicator displays the `Done` message, select the `Skip Next button` to proceed to the files and database restoration step.
 
-# Step B. Restore files & database
+# Step D. Restore files & database
 1. Click the `Check Connection` button to open the `Restore Files` dialog. 
 1. Select a backup archive from the `Restore Backup Archive` dropdown. If no backups are available, return to Step A, above. 
 1. Choose the files you wish to restore: 
