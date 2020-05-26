@@ -1,7 +1,8 @@
 # Table of Contents
 - [Using the logs](#using-the-logs)
 - [Restore Issues](#restore-issues)
-   * [Could not run restore script](#could-not-run-restore-script-sent-hash-is-empty)
+   * [Could not run restore script directly](#could-not-run-restore-script-directly)
+   * [## AUTH_KEY doesn't match the sent HASH](###could-not-run restore-script-auth_key-doesnt-match-the-sent-hash)
    * [CURL communication error](#curl-communication-error-with-the-restore-host)
    * [No database available](#no-database-is-available)
    * [autoload.php does not exist](#autoloadphp-does-not-exist)
@@ -20,7 +21,7 @@ Once logging is enabled, attempt to generate a backup. When the process is compl
 XCloner logs the restore steps by default. To troubleshoot problems with a restoration, review the `restore.log` file. This file can be found in the folder specified in the `Backup Storage Location` (XCloner settings). 
 
 # Restore Issues
-## Could not run restore script, sent HASH is empty
+## Could not run restore script directly
 ### Observed behavior
 When accessing the restore script directly, the following error is displayed: `{"status":"404","statusText":"Could not run restore script directly. Enter the URL above in the Restore Backup area of XCloner and click Check Connection."}`. 
 ### Possible Causes
@@ -28,8 +29,7 @@ The restore script is not meant to be accessed directly.
 ### Solutions
 Access the restore script from XCloner as described in the [Restoring a backup remotely documentation](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-remotely).
 
-# Restore Issues
-## Could not run restore script, AUTH_KEY doesn't match the sent HASH!
+## Could not run restore script, AUTH_KEY doesn't match the sent HASH
 ### Observed behavior
 When accessing the restore script directly, the following error is displayed: `Could not run restore script, AUTH_KEY doesn't match the sent HASH. Please replace the restore script on the remote/target host with a new copy downloaded from the local site and try again.`. 
 ### Possible Causes
