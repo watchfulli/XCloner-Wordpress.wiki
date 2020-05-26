@@ -4,7 +4,7 @@
 1. [Installing XCloner](https://github.com/watchfulli/XCloner-Wordpress/wiki/Installing-XCloner)
 1. [Generating your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Generating-your-first-backup-in-4-simple-steps)
 1. [Scheduling your first backup](https://github.com/watchfulli/XCloner-Wordpress/wiki/Scheduling-your-first-backup)
-1. [General troubleshooting](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting-Backups)
+1. [Troubleshooting](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting-Backups)
 
 ### Restore a backup
 1. [Restore locally](https://github.com/watchfulli/XCloner-Wordpress/wiki/Restoring-a-backup-locally)
