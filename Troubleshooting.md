@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 - [Using the logs](#using-the-logs)
 - [Restore Issues](#restore-issues)
    * [Could not run restore script directly](#could-not-run-restore-script-directly)
