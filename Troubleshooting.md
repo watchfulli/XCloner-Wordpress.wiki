@@ -1,4 +1,3 @@
-## Table of Contents
 ### Table of Contents
 - [Using the logs](#using-the-logs)
 - [Restore Issues](#restore-issues)
