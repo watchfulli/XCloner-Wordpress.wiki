@@ -1,5 +1,5 @@
 ### Table of Contents
-- [Using the logs](#using-the-logs)
+- [Using the logs](#using-the-backup-logs)
 - [Dropbox issues](#dropbox-issues)
 - [WebDAV issues](#webdav-issues)
 
