@@ -1,3 +1,5 @@
+This is the main troubleshooting document for XCloner. If you are having issues with the restore process, [dedicated troubleshooting resources are available](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting-the-restore-process). 
+
 ### Table of Contents
 - [Using the logs](#using-the-backup-logs)
 - [Dropbox issues](#dropbox-issues)
