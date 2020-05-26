@@ -1,3 +1,5 @@
+This is the troubleshooting document for the XCloner restore process. If you are having issues with creating or managing backups, or general XCloner usage, a [dedicated troubleshooting resource is available](https://github.com/watchfulli/XCloner-Wordpress/wiki/Troubleshooting). 
+
 ### Table of Contents
 - [Using the restore logs](#using-the-restore-logs)
 - [Could not run restore script directly](#could-not-run-restore-script-directly)
