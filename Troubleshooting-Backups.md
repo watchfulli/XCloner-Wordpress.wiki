@@ -3,13 +3,12 @@
 - [Dropbox issues](#dropbox-issues)
 - [WebDAV issues](#webdav-issues)
 
-# Using the logs
-## Backup logs
+# Using the backup logs
 XCloner has a robust logging feature (disabled by default) that will help when troubleshooting backup problems. 
-### Enable logging
+## Enable logging
 Enable logging by activating the feature in the XCloner `General Options` area of the settings. 
 ![Enable Logging](https://user-images.githubusercontent.com/3446372/82555134-d3a69f00-9b2c-11ea-86d7-6d60a27faa6a.png)
-### Review the logs
+## Review the logs
 Once logging is enabled, attempt to generate a backup. When the process is complete (even if the backup fails), visit the XCloner `Dashboard` and click `XCloner Debugger` tab. Review each step of the backup process to look for details on the errors that may be interfering with backup completion.  
 
 # Dropbox issues
