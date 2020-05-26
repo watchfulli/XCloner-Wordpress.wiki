@@ -2,7 +2,7 @@
 - [Using the logs](#using-the-logs)
 - [Restore Issues](#restore-issues)
    * [Could not run restore script directly](#could-not-run-restore-script-directly)
-   * [AUTH_KEY doesn't match the sent HASH](#could-not-run restore-script-auth_key-doesnt-match-the-sent-hash)
+   * [AUTH_KEY doesn't match the sent HASH](#could-not-run restore-script-authkey-doesnt-match-the-sent-hash)
    * [CURL communication error](#curl-communication-error-with-the-restore-host)
    * [No database available](#no-database-is-available)
    * [autoload.php does not exist](#autoloadphp-does-not-exist)
