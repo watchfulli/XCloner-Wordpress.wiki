@@ -1,9 +1,13 @@
 ### Table of Contents
+- [Using the restore logs](#using-the-restore-logs)
 - [Could not run restore script directly](#could-not-run-restore-script-directly)
 - [AUTH_KEY doesn't match the sent HASH](#could-not-run-restore-script-auth_key-doesnt-match-the-sent-hash)
 - [CURL communication error](#curl-communication-error-with-the-restore-host)
 - [No database available](#no-database-is-available)
 - [autoload.php does not exist](#autoloadphp-does-not-exist)
+
+# Using the restore logs
+XCloner logs the restore steps by default. To troubleshoot problems with a restoration, review the `restore.log` file. This file can be found in the folder specified in the `Backup Storage Location` (XCloner settings). 
 
 # Could not run restore script directly
 ## Observed behavior
