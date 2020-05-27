@@ -4,7 +4,7 @@ XCloner includes a simple command-line interface (CLI). Currently, the XCloner C
 [path-to-xloner-plugin]/xcloner.php [options]
 
 ## Options
-`-h   Display help`
+`-h`   Display help
 
 `-p <profile name>   Specify the backup profile name or ID`
 
