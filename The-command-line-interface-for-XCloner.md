@@ -5,6 +5,7 @@ XCloner includes a simple command-line interface (CLI). Currently, the XCloner C
 
 ## Options
 `-h   Display help`
+
 `-p <profile name>   Specify the backup profile name or ID`
 `-v   Verbose output`
 
