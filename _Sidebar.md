@@ -42,6 +42,7 @@
 1. Restore a differential backup
 1. Generate a multisite backup
 1. Restore a multisite backup
+1. [XCloner CLI](https://github.com/watchfulli/XCloner-Wordpress/wiki/The-command-line-interface-for-XCloner)
 
 ### XCloner Maintenance
 1. Upgrading XCloner
