@@ -19,4 +19,4 @@ Using the CLI you can quickly create backups or schedule custom schedules using 
 
 2. Backup using profile `weekly backup` in non-verbose mode:
 
-`php ~/public_html/wp-content/plugins/xcloner-backup-and-restore/xcloner.php "weekly backup"`
+   `php ~/public_html/wp-content/plugins/xcloner-backup-and-restore/xcloner.php "weekly backup"`
