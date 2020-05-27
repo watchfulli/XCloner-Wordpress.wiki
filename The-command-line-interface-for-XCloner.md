@@ -1,7 +1,7 @@
 XCloner includes a simple command-line interface (CLI). Currently, the XCloner CLI has a single purpose: to allow backups to be taken from the command line.
 
 # Usage
-`path/to/php [path/to/xloner/plugin/]xcloner.php [options]`
+`path/to/php [path/to/xcloner/plugin/]xcloner.php [options]`
 
 ## Options
 `-h` Display help
@@ -11,3 +11,4 @@ XCloner includes a simple command-line interface (CLI). Currently, the XCloner C
 `-v`   Verbose output
 
 # Examples
+1. `php ~/public_html/wp-content/plugins/xcloner-backup-and-restore/xcloner.php 1 -v`
