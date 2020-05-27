@@ -15,7 +15,7 @@ Using the CLI you can quickly create backups or schedule custom schedules using 
 # Examples
 1. Backup using profile ID 2 in verbose mode:
 
-`php ~/public_html/wp-content/plugins/xcloner-backup-and-restore/xcloner.php 2 -v`
+   `php ~/public_html/wp-content/plugins/xcloner-backup-and-restore/xcloner.php 2 -v`
 
 2. Backup using profile `weekly backup` in non-verbose mode:
 
