@@ -1,5 +1,7 @@
 XCloner includes a simple command-line interface (CLI). Currently, the XCloner CLI has a single purpose: to allow backups to be taken from the command line.
 
+Using the CLI you can quickly create backups or schedule custom schedules using the `crontask` feature on your server.  
+
 # Usage
 `path/to/php [path/to/xcloner/plugin/]xcloner.php [options]`
 
