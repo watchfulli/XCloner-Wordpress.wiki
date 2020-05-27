@@ -8,7 +8,7 @@ Using the CLI you can quickly create backups or schedule custom schedules using 
 ## Options
 `-h` Display help
 
-`-p <profile name>` Specify the backup profile name or ID`
+`-p <profile name>` Specify the backup profile name or ID
 
 `-v`   Verbose output
 
