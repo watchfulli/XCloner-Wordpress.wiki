@@ -19,7 +19,7 @@ The advantages of using the XCloner CLI include:
 `-v`   Verbose output
 
 # Examples
-1. Backup using profile ID 2 in verbose mode:
+1. Backup using `profile ID 2` in verbose mode:
 
    `php ~/public_html/wp-content/plugins/xcloner-backup-and-restore/xcloner.php -p 2 -v`
 
