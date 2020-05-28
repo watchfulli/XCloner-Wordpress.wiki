@@ -14,7 +14,7 @@ The advantages of using the XCloner CLI include:
 ## Options
 `-h` Display help
 
-`-p <profile name>` Specify the backup profile name or ID
+`-p <profile>` Specify the backup profile name or ID
 
 `-v`   Verbose output
 
