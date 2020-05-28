@@ -6,7 +6,7 @@ Using the CLI you can easily create backups from the command line or schedule cu
 The advantages of using the XCloner CLI include:
 1. Launch backups without having to log into the website backend.
 1. Create custom backup schedules by launching CLI commands via `crontask`. 
-1. Complete tasks more quickly. Backups stored locally and performed via command line can be up to 6-times faster than those performed in the WordPress backend (up to 4-times faster for backups stored remotely).    
+1. Complete tasks more quickly. Backups stored locally and performed via command line can be completed up to 6-times faster than those performed in the website backend (up to 4-times faster for backups stored remotely). 
 
 # Usage
 `path/to/php [path/to/xcloner/plugin/]xcloner.php [options]`
