@@ -21,7 +21,7 @@ We recommend that all backups be stored in multiple offsite locations. For the p
 **Policy:** Weekly backups with 8-week retention. 
 1. Backup frequency: Once weekly, scheduled, full-site.
 1. `Delete Backup After Remote Storage Transfer`: Yes
-1. `Cleanup Days`: 56
+1. `Cleanup Age`: 56
 1. `Cleanup by Quantity`: 0
 1. `Cleanup by Capacity (MB)`: 0
 1. `Keep backups taken on days`: 0
