@@ -9,7 +9,7 @@ In this document we will detail the basic process of generating a complete site 
 1. Review the `Send Email Notification To` field. By default the `Administration Email Address` from the site settings is used but you may enter any valid Email address.
 1. Click the `Next` button at the bottom of the page.
 
-![Generate backup options.](https://user-images.githubusercontent.com/3446372/83665307-da9fc980-a590-11ea-81ca-a0a4c58d548d.png)
+![Backup Options](https://user-images.githubusercontent.com/3446372/83665697-644f9700-a591-11ea-81ac-f8ab92411c91.png)
 
 ## Step 2. Choose a database(s).
 1. Select the database(s) you would like to **include** in the backup archive. The database used for your WordPress site is pre-selected, but additional databases will be shown if they are available.
