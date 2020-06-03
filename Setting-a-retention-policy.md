@@ -9,7 +9,7 @@ To use Dropbox as an example, be sure that you specify a `Dropbox prefix` when y
 
 ## Cleanup conditions
 The following cleanup options are available in XCloner:
-1. `Delete Backup After Remote Storage Transfer`: This will delete all local copies of a backup once they have been transferred to a remote location.
+1. `Delete local copy after transfer`: This will delete all local copies of a backup once they have been transferred to a remote location.
 1. `Cleanup Age`: This is the maximum number of days that a file will be stored. `0` disables this feature.
 1. `Cleanup by Quantity`: This is the maximum number of backup archives to retain. `0` disables this feature.
 1. `Cleanup by Capacity`: This is the maximum combined file size (in megabytes) of all the backup archives together. Once this limit has been reached, the oldest backups will be deleted until the combined file size is lower than the value specified here. `0` disables this feature.
